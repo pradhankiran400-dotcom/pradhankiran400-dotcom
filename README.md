@@ -43,7 +43,7 @@ me = Kiran()
 
 ### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css" />
 
 ### AI / MACHINE LEARNING
 
@@ -51,19 +51,10 @@ me = Kiran()
 
 ### BACKEND / DATABASE / DEVOPS
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,git,github,linux,vscode" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,git,github,vscode" />
 
 </div>
 
-## 🧠 `03 / CURRENT MISSIONS`
-
-- [x] Machine Learning fundamentals
-- [x] Deep Learning fundamentals
-- [x] Generative AI fundamentals
-- [ ] Advanced AI Agents and MCP
-- [ ] Backend Engineering
-- [ ] MLOps and CI/CD
-- [ ] Open-source contributions
 
 ## 🚀 `04 / FEATURED PROJECTS`
 
@@ -71,7 +62,6 @@ me = Kiran()
 |---|---|
 | 🤖 AgentPay | Autonomous AI purchasing agent |
 | 🌾 Smart Crop Advisory | AI-powered crop advisory system |
-| 🎯 SkillLens | ML-based placement readiness prediction |
 | 🧠 AI Voice RAG | Voice-enabled RAG assistant |
 
 ## 📊 `05 / GITHUB ANALYTICS`
@@ -199,7 +189,6 @@ An AI-driven project focused on agricultural advisory and early warning of farme
 
 <div align="center">
 
-**More projects coming soon... ⚡**
 
 </div>
 
