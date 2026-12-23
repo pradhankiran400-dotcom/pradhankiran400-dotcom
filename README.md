@@ -56,65 +56,7 @@ me = Kiran()
 </div>
 
 
-## 🚀 `04 / FEATURED PROJECTS`
 
-| Project | Description |
-|---|---|
-| 🤖 AgentPay | Autonomous AI purchasing agent |
-| 🌾 Smart Crop Advisory | AI-powered crop advisory system |
-| 🧠 AI Voice RAG | Voice-enabled RAG assistant |
-
-## 📊 `05 / GITHUB ANALYTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pradhankiran400-dotcom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=BC8CFF&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradhankiran400-dotcom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=C9D1D9" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=pradhankiran400-dotcom&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=BC8CFF&currStreakLabel=00F7FF" />
-
-</div>
-
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/pradhankiran400-dotcom/pradhankiran400-dotcom/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/pradhankiran400-dotcom">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F7FF" />
-</a>
-
-<a href="https://www.linkedin.com/in/kiran-kumar-pradhan-b65198369">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F7FF" />
-</a>
-
-<br/><br/>
-
-
-
-<h2 align="center">🏆 GITHUB ACHIEVEMENTS</h2>
-
-<p align="center">
-  <img
-    src="https://trophy.ryglcloud.net/?username=pradhankiran400-dotcom&theme=tokyonight&no-frame=true&no-bg=true&column=4"
-    width="100%"
-    alt="GitHub Trophies"
-  />
-</p>
 ## 🚀 TOP PROJECTS
 
 <div align="center">
